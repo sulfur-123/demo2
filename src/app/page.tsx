@@ -1,4 +1,5 @@
 import About from "@/components/About";
+import ChatAddon from "@/components/ChatAddon";
 import Contact from "@/components/Contact";
 import Education from "@/components/Education";
 import Experience from "@/components/Experience";
@@ -16,6 +17,7 @@ export default function Home() {
       <Projects />
       <Education />
       <Contact />
+      <ChatAddon />
     </main>
   );
 }

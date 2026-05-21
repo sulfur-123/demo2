@@ -20,6 +20,11 @@
 # production
 /build
 
+# python (chat add-on)
+__pycache__/
+*.py[cod]
+chat/.venv/
+
 # misc
 .DS_Store
 *.pem
