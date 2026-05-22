@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "chat": "python chat/gradio_chat.py"
+    "chat": "python chat/gradio_chat.py",
+    "docker:start": "docker\\start-windows.bat",
+    "docker:stop": "docker\\stop-windows.bat"
   },
   "dependencies": {
     "next": "16.2.6",

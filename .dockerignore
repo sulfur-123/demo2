@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+.git
+.gitignore
+*.md
+!backend/data/person_context.md
+!chat/person_context.md
+.env
+.env.*
+__pycache__
+*.py[cod]
+chat/.venv
+backend/.venv
+.cursor
+agent-transcripts

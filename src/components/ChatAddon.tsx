@@ -1,11 +1,14 @@
 const CHAT_URL = process.env.NEXT_PUBLIC_CHAT_URL ?? "http://127.0.0.1:7860";
+const isExternal =
+  CHAT_URL.startsWith("http://") || CHAT_URL.startsWith("https://");
 
 export default function ChatAddon() {
   return (
     <a
       href={CHAT_URL}
-      target="_blank"
-      rel="noopener noreferrer"
+      {...(isExternal
+        ? { target: "_blank", rel: "noopener noreferrer" }
+        : {})}
       className="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2 rounded-full border border-cyan-500/40 bg-gradient-to-r from-cyan-600 to-teal-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-900/40 transition-transform hover:scale-105 hover:opacity-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0f1a]"
       aria-label="Open AI chat about Gadam Munisricharan in a new tab"
     >

@@ -24,6 +24,8 @@
 __pycache__/
 *.py[cod]
 chat/.venv/
+backend/.venv/
+.cache/
 
 # misc
 .DS_Store
